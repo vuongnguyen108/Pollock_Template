@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@theme {
+  /* Screens */
+  --breakpoint-sm: 30rem; /* 480px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 80rem; /* 1280px */
+}
+
+@layer base {
+  body {
+    @apply font-primary text-n-500 overflow-x-clip;
+  }
+  
+  p {
+    @apply text-sm font-normal leading-7 font-secondary text-n-300;
+  }
+  button {
+    @apply px-8 py-4 cursor-pointer;
+  }
+  img {
+    @apply block object-cover max-w-full;
+  }
+}
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  padding-block: 4rem;
+  width: 100%;
+  max-width: 1170px;
+  overflow-x: clip;
+
+  @media (min-width: theme("screens.md")) {
+    padding-inline: 2rem;
+    padding-block: 4rem;
+  }
+
+  @media (min-width: theme("screens.lg")) {
+    padding-inline: 0;
+    padding-block: 7.5rem;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply flex justify-center items-center rounded-[5px] bg-p text-white font-medium uppercase
+    hover:shadow-[0_5px_20px_rgba(18,2,47,0.15)] transition-all duration-250 hover:opacity-95;
+  }
+  
+  .text-gradient {
+    background: linear-gradient(to right, #8680ff 0%, #fdbfec 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .heading-title {
+    @apply font-medium text-2xl md:text-5xl md:leading-14  tracking-tight md:tracking-[-2px];
+  }
+
+  .heading-subtitle {
+    @apply font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5;
+  }
+
+  input::placeholder {
+    @apply text-[#E7E5EA] font-secondary;
+  }  
+
+  
+}

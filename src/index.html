@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/img_logo.svg" />
+    <title>Pollock Template</title>
+
+    <!-- Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link href="./output.css" rel="stylesheet" />
+    <style></style>
+  </head>
+  <body>
+    <div class="root">
+      <header
+        class="fixed top-0 flex justify-start w-full gap-5 px-10 py-2 mx-auto bg-white z-999 md:py-4 md:justify-between lg:px-50 h-15 md:h-auto"
+      >
+        <div class="flex items-center">
+          <img class="" src="./images/img_logo.svg" alt="Pollock Logo" />
+        </div>
+
+        <ul class="items-center hidden uppercase lg:gap-7.5 text-n-300 lg:flex">
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">Home</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Home 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Home 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Home 3</a></li>
+            </ul>
+          </li>
+
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">Services</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Services 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Services 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Services 3</a></li>
+            </ul>
+          </li>
+
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">About</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">About 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">About 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">About 3</a></li>
+            </ul>
+          </li>
+
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">Pages</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Pages 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Pages 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Pages 3</a></li>
+            </ul>
+          </li>
+
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">Blog</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Blog 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Blog 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Blog 3</a></li>
+            </ul>
+          </li>
+          
+          <li class="group relative cursor-pointer hover:text-n-500 py-3
+          before:top-0 before:content-[''] before:hidden hover:before:block before:size-2.5 before:bg-active before:rounded-full before:absolute before:left-1/2 before:-translate-x-1/2 flex items-center
+          ">
+            <a href="">Contact</a>           
+            
+            <ul class="hidden group-hover:flex absolute top-12 -left-4.25 z-50 min-w-42.5 max-w-55 bg-[#bbb] py-4 flex-col opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-200 wrap-break-word max-h-70">
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Contact 1</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Contact 2</a></li>
+              <li class="py-2 hover:bg-amber-300"><a href="" class="block w-full px-4 text-white hover:text-n-500">Contact 3</a></li>
+            </ul>
+          </li>
+          
+        </ul>
+
+        <div class="hidden md:flex items-center gap-7.5">
+          <div class="flex gap-6">
+            <div class="cursor-pointer size-6">
+              <img src="./images/icon_search.png" alt="search icon" />
+            </div>
+            <div
+              class="size-6 relative cursor-pointer before:content-[''] before:block before:size-2.5 before:bg-notify before:rounded-full before:absolute before:left-1/2"
+            >
+              <img src="./images/icon_bag.png" alt="bag icon" />
+            </div>
+          </div>
+          <button class="btn">Sign up</button>
+        </div>
+      </header>
+      <main>
+        <!-- Hero -->
+        <section
+          id="hero"
+          class="h-fit-content md:h-screen mt-15 md:mt-0 bg-[url('./images/img_bg.png')] bg-cover lg:bg-center bg-no-repeat md:bg-position-[70%_10%] bg-position-[0%_20%]"
+        >
+          <div
+            class="container relative flex flex-col justify-start md:h-full md:justify-center max-w-950px"
+          >
+            <div class="w-full md:w-3/5">
+              <div class="flex flex-col">
+                <h2 class="text-3xl font-medium tracking-tight text-center md:text-left leading-12 md:text-6xl lg:text-7xl md:leading-19">
+                  Branding to fuel your growth
+                  <span class="text-gradient">goals & ideas.</span>
+                </h2>
+                <p class="text-[18px] tracking-tight md:mt-10 md:text-[#2d3341] lg-text-n-300 text-center md:text-left">
+                  We're a digital product and UX agency in San Francisco.
+                  Strategy, design, and development across all platforms.
+                </p>
+              </div>
+
+              <div class="flex flex-col md:flex-row mt-17.5 gap-2.5">
+                <button class="btn">Get started</button>
+                <div class="flex justify-center items-center gap-1.75">
+                  <div class="flex items-center justify-center bg-white rounded-full w-13 h-13">
+                    <img src="./images/icon_right_arrow.png" alt="" class="" />
+                  </div>
+                  <span class="uppercase text-[15px] font-medium tracking-tight"
+                    >How it works</span
+                  >
+                </div>
+              </div>
+
+              <div
+                class="absolute flex items-center justify-center -translate-x-1/2 rounded-full shadow-[0_5px_20px_rgba(18,2,47,0.15)] -bottom-10 left-1/2 size-20 bg-next"
+              >
+                <img src="./images/icon_down_arrow.png" alt="down arrow" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Service -->
+        <section id="services">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="heading-title">
+                We design engaging digital products used by millions of people
+              </h2>
+              <p class="heading-subtitle">
+                We team up with marketing departments of large companies and
+                startups to deliver award‑winning websites
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 mt-20 gap-7.5 mb-8 md:mb-17.5 lg:grid-cols-3"
+            >
+              <div
+                class="flex flex-col items-center border border-[#DFE4EA] lg:border-[#F3F5F6] rounded-[20px] px-2 py-6 lg:px-8.75 lg:py-15 hover:border-0 hover:shadow-[0_5px_20px_rgba(18,2,47,0.15)] transition-shadow duration-250 cursor-pointer"
+              >
+                <div class="">
+                  <div class="w-15 h-15">
+                    <img src="./images/img_rocket.png" alt="Branding" />
+                  </div>
+                </div>
+                <div class="flex flex-col mt-5.5 items-center">
+                  <h3
+                    class="text-[28px] lg:text-[22px] leading-6.5 tracking-[-1px] text-[#120F1F]"
+                  >
+                    Branding
+                  </h3>
+                  <p
+                    class="font-secondary text-[20px] leading-4.5 px-4 lg:px-0 mt-5 lg: lg:text-base text-center"
+                  >
+                    We design digital platforms to empower users and your
+                    brand's tribe.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-col items-center border border-[#DFE4EA] lg:border-[#F3F5F6] rounded-[20px] px-2 py-6 lg:px-8.75 lg:py-15 hover:border-0 hover:shadow-[0_5px_20px_rgba(18,2,47,0.15)] transition-shadow duration-250 cursor-pointer"
+              >
+                <div class="">
+                  <div class="w-15 h-15">
+                    <img src="./images/img_layer.png" alt="development" />
+                  </div>
+                </div>
+                <div class="flex flex-col mt-5.5 items-center">
+                  <h3
+                    class="text-[28px] lg:text-[22px] leading-6.5 tracking-[-1px] text-[#120F1F]"
+                  >
+                    Development
+                  </h3>
+                  <p
+                    class="font-secondary text-[20px] leading-4.5 px-4 lg:px-0 mt-5 lg:mt-10 lg:text-base text-center"
+                  >
+                    We design digital platforms to empower users and your
+                    brand's tribe.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex flex-col items-center border border-[#DFE4EA] lg:border-[#F3F5F6] rounded-[20px] px-2 py-6 lg:px-8.75 lg:py-15 hover:border-0 hover:shadow-[0_5px_20px_rgba(18,2,47,0.15)] transition-shadow duration-200 cursor-pointer"
+              >
+                <div class="">
+                  <div class="w-15 h-15">
+                    <img src="./images/img_chart.png" alt="Strategy" />
+                  </div>
+                </div>
+                <div class="flex flex-col mt-5.5 items-center">
+                  <h3
+                    class="text-[28px] lg:text-[22px] leading-6.5 tracking-[-1px] text-[#120F1F]"
+                  >
+                    Strategy
+                  </h3>
+                  <p
+                    class="font-secondary text-[20px] leading-4.5 px-4 lg:px-0 mt-5 lg:mt-10 lg:text-base text-center"
+                  >
+                    We design digital platforms to empower users and your
+                    brand's tribe.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex justify-center">
+              <button class="btn">
+                View Our Services
+              </button>
+            </div>
+
+            <div
+              class="flex flex-col items-center gap-10 mt-20 text-center lg:gap-20 lg:mt-40"
+            >
+              <p class="text-4xl text-black leading-11.5 tracking-[-1px]">
+                Working with the most trusted brands in the industry
+              </p>
+              <div class="flex gap-4 md:gap-25">
+                <div class="cursor-pointer">
+                  <img src="./images/img_google.svg" alt="Google" />
+                </div>
+                <div class="cursor-pointer">
+                  <img src="./images/img_netflix.svg" alt="Netflix" />
+                </div>
+                <div class="cursor-pointer">
+                  <img src="./images/img_slack.svg" alt="Slack" />
+                </div>
+                <div class="cursor-pointer">
+                  <img src="./images/img_intercom.svg" alt="Intercom" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Project -->
+        <section id="projects" class="bg-[#F7F5F1]">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="heading-title">
+                Digital products that people love to use
+              </h2>
+              <p class="heading-subtitle">
+                Applying behavioral science to customer experience
+              </p>
+            </div>
+
+            <div
+              class="project-area flex flex-col gap-20 lg:gap-37.5 mt-10 lg:mt-30"
+            >
+              <!-- Project 01 -->
+              <div
+                class="project flex flex-col items-center md:flex-row md:gap-32.5"
+              >
+                <div class="h-120 md:h-180">
+                  <img
+                    class="w-full h-full"
+                    src="./images/img_project01.png"
+                    alt="Project01"
+                  />
+                </div>
+                <div class="flex flex-col justify-center md:w-142.5">
+                  <h2 class="text-4xl font-medium leading-11.5 tracking-[-1px]">
+                    Web3 Experience Design
+                  </h2>
+                  <p
+                    class="font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5"
+                  >
+                    In the new digital era, users are in control of content and
+                    community, and experience design is essential.
+                  </p>
+                  <div class="mt-12.5 md:w-106 flex md:block">
+                    <div class="flex flex-col gap-7.5">
+                      <div class="flex gap-4.25 items-start">
+                        <div class="w-8 h-8">
+                          <img
+                            src="./images/icon_project01.png"
+                            alt="computer"
+                          />
+                        </div>
+
+                        <div>
+                          <h3 class="text-[18px] leading-7 tracking-[0.4px]">
+                            Design & Development Systems
+                          </h3>
+                          <p class="leading-6.5 font-secondary text-[16px]">
+                            Chat, start meetings or join them with a click from
+                            within your conversation.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="flex gap-4.25 items-start">
+                        <div class="w-8 h-8">
+                          <img
+                            src="./images/icon_project01.png"
+                            alt="computer"
+                          />
+                        </div>
+
+                        <div>
+                          <h3 class="text-[18px] leading-7 tracking-[0.4px]">
+                            Design & Development Systems
+                          </h3>
+                          <p class="leading-6.5 font-secondary text-[16px]">
+                            Chat, start meetings or join them with a click from
+                            within your conversation.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="flex gap-4.25 items-start">
+                        <div class="w-8 h-8">
+                          <img
+                            src="./images/icon_project01.png"
+                            alt="computer"
+                          />
+                        </div>
+
+                        <div>
+                          <h3 class="text-[18px] leading-7 tracking-[0.4px]">
+                            Design & Development Systems
+                          </h3>
+                          <p class="leading-6.5 font-secondary text-[16px]">
+                            Chat, start meetings or join them with a click from
+                            within your conversation.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 02 -->
+              <div
+                class="project flex flex-col items-center md:flex-row-reverse md:gap-32.5"
+              >
+                <div class="h-120 md:h-180">
+                  <img
+                    class="w-full h-full"
+                    src="./images/img_project02.png"
+                    alt="Project02"
+                  />
+                </div>
+                <div class="flex flex-col justify-center md:w-142.5">
+                  <h2 class="text-4xl font-medium leading-11.5 tracking-[-1px]">
+                    We create world-class products
+                  </h2>
+                  <p
+                    class="font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5"
+                  >
+                    In the new digital era, users are in control of content and
+                    community, and experience design is essential.
+                  </p>
+                  <p
+                    class="font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5"
+                  >
+                    Our full‑stack design and development agency based in San
+                    Francisco provides front‑end and back‑end development
+                    services working closely with our designers. As a UX UI and
+                    app development company, we build native mobile apps for iOS
+                    and Android, web applications, apps for wearables, and
+                    B2B/enterprise software.
+                  </p>
+
+                  <div class="mt-4">
+                    <button class="btn">
+                      Discover Now
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 03 -->
+              <div
+                class="project flex flex-col items-center md:flex-row md:gap-32.5"
+              >
+                <div class="h-120 md:h-180">
+                  <img
+                    class="w-full h-full"
+                    src="./images/img_project03.png"
+                    alt="Project03"
+                  />
+                </div>
+                <div class="flex flex-col justify-center md:w-142.5">
+                  <h2 class="text-4xl font-medium leading-11.5 tracking-[-1px]">
+                    UI/UX design and branding agency
+                  </h2>
+                  <p
+                    class="font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5"
+                  >
+                    We start each new digital product design partnership with an
+                    in‑depth discovery phase to immerse ourselves in your
+                    business. Our UX/UI designers interview stakeholders,
+                    conduct user research, analyze your competition, and
+                    consolidate content.
+                  </p>
+                  <p
+                    class="font-secondary text-[18px] leading-7 tracking-[-0.3px] mt-7.5"
+                  >
+                    The result is an action plan on executing a holistic brand
+                    and user experience.
+                  </p>
+
+                  <div class="mt-4">
+                    <button class="btn">
+                      Our Services
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="explore">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="heading-title">
+                Explore our recent client success stories and witness our full
+                360 transformations come to life
+              </h2>
+
+              <div class="flex mt-10 md:mt-25 flex-col gap-12.5 explore-box">
+                <div class="flex flex-col md:flex-row gap-7.5">
+                  <div
+                    class="flex flex-col items-center md:items-start gap-3 md:gap-7.25 group/explore-item cursor-pointer"
+                  >
+                    <div
+                      class="h-87.5 md:h-142.5 rounded-[40px] overflow-hidden"
+                    >
+                      <img
+                        class="w-full h-full"
+                        src="./images/img_explore01.png"
+                        alt=""
+                      />
+                    </div>
+                    <span class="text-p text-[22px] leading-8 tracking-[-1px] group-hover/explore-item:underline"
+                      >UX/UI Design</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center md:items-start gap-3 md:gap-7.25 group/explore-item cursor-pointer"
+                  >
+                    <div
+                      class="h-87.5 md:h-142.5 rounded-[40px] overflow-hidden"
+                    >
+                      <img
+                        class="w-full h-full"
+                        src="./images/img_explore02.png"
+                        alt=""
+                      />
+                    </div>
+                    <span class="text-p text-[22px] leading-8 tracking-[-1px] group-hover/explore-item:underline"
+                      >NFT Market UI</span
+                    >
+                  </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-7.5">
+                  <div
+                    class="flex flex-col items-center md:items-start gap-3 md:gap-7.25 group/explore-item cursor-pointer"
+                  >
+                    <div
+                      class="h-87.5 md:h-142.5 rounded-[40px] overflow-hidden"
+                    >
+                      <img
+                        class="w-full h-full"
+                        src="./images/img_explore03.png"
+                        alt=""
+                      />
+                    </div>
+                    <span class="text-p text-[22px] leading-8 tracking-[-1px] group-hover/explore-item:underline"
+                      >Health Mobile App</span
+                    >
+                  </div>
+                  <div
+                    class="flex flex-col items-center md:items-start gap-3 md:gap-7.25 group/explore-item cursor-pointer"
+                  >
+                    <div
+                      class="h-87.5 md:h-142.5 rounded-[40px] overflow-hidden"
+                    >
+                      <img
+                        class="w-full h-full"
+                        src="./images/img_explore04.png"
+                        alt=""
+                      />
+                    </div>
+                    <span class="text-p text-[22px] leading-8 tracking-[-1px] group-hover/explore-item:underline"
+                      >Wallet App Development</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="cta" class="bg-[url('./images/img_bg_cta.png')]">
+          <div class="container">
+            <div class="text-center">
+              <h2 class="heading-title">
+                We design & develop transformative user experiences from Silicon
+                Valley
+              </h2>
+              <p class="heading-subtitle">
+                Are you ready to start your project? Contact us today and get
+                started!
+              </p>
+            </div>
+            <div class="flex justify-center mt-4 md:mt-16.25">
+              <button class="btn">Get started</button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bg-[#292F3A]">
+        <div class="container pb-6.75">
+          <div
+            class="flex flex-col md:flex-row items-start justify-between] gap-7.5"
+          >
+            <div class="flex justify-center w-full">
+              <img
+                class="w-42.25"
+                src="./images/img_logo_light.png"
+                alt="Pollock Logo"
+              />
+            </div>
+            <div class="w-full text-center lg:min-w-42.5">
+              <h3
+                class="text-white text-3xl md:text-[22px] leading-8 tracking-[-1px] mb-5"
+              >
+                Company
+              </h3>
+              <ul class="flex flex-col gap-2.5">
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Work</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Careers</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Pricing</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Blog</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="w-full text-center lg:min-w-42.5">
+              <h3
+                class="text-white text-3xl md:text-[22px] leading-8 tracking-[-1px] mb-5"
+              >
+                Services
+              </h3>
+              <ul class="flex flex-col gap-2.5">
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Branding</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Websites</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Development</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Strategy</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Platforms</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="w-full text-center lg:min-w-42.5">
+              <h3
+                class="text-white text-3xl md:text-[22px] leading-8 tracking-[-1px] mb-5"
+              >
+                Contact
+              </h3>
+              <ul class="flex flex-col gap-2.5">
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Help Desk</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Docs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Open a Ticket</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Chat</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href=""
+                    class="text-[#E7E5EA] text-[18px] md:text-[14px] uppercase leading-6"
+                    >Forum</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="w-full md:w-92.5 text-center md:text-left">
+              <h3
+                class="text-white text-3xl md:text-[22px] leading-8 tracking-[-1px] mb-5"
+              >
+                Newsletter
+              </h3>
+              <form action="" class="">
+                <p
+                  class="text-[#E7E5EA] text-[18px] md:text-[16px] leading-6.5 font-secondary"
+                >
+                  Subscribe to our newsletter to keep up to date on our
+                  marketing, website, design services, and tips.
+                </p>
+                <div class="flex flex-col md:flex-row gap-1.5 mt-6.25 mb-3.75">
+                  <input
+                    type="text"
+                    placeholder="Enter email"
+                    class="bg-[#E7E5EA] rounded-[5px] px-4.5 py-2.75 flex-1"
+                  />
+                  <div class="justify-self-end">
+                    <button class="w-full btn md:w-auto">submit</button>
+                  </div>
+                </div>
+                <p
+                  class="text-[#E7E5EA] text-[16px] md:text-[14px] leading-6.5 font-secondary"
+                >
+                  We hate spam as much as you do. We will never, ever send you
+                  such emails.
+                </p>
+              </form>
+            </div>
+          </div>
+
+          <div
+            class="flex flex-col md:flex-row gap-3 items-center justify-between border-t border-t-[#7B88A8] pt-6.75 mt-10 md:mt-25"
+          >
+            <p class="font-secondary leading-6.5 text-white">
+              © 2022 Pollock LLC. All Rights Reserved. Terms & Conditions.
+              Privacy Policy.
+            </p>
+            <div class="flex gap-5">
+              <div
+                class="flex items-center justify-center rounded-full w-13 h-13 bg-p"
+              >
+                <img src="./images/img_facebook.png" alt="facebook" />
+              </div>
+              <div
+                class="flex items-center justify-center rounded-full w-13 h-13 bg-p"
+              >
+                <img src="./images/img_twitter.png" alt="twitter" />
+              </div>
+              <div
+                class="flex items-center justify-center rounded-full w-13 h-13 bg-p"
+              >
+                <img src="./images/img_linkedin.png" alt="linkedin" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
